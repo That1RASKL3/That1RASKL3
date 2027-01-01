@@ -1,4 +1,6 @@
-𝚂𝚎𝚎𝚗<img width="1246" height="240" alt="1000000421" src="https://github.com/user-attachments/assets/1757ea89-2905-4a1e-86f1-8ddc448d730c" />
+❥ ![](https://komarev.com/ghpvc/?username=That1RASKL3&base=0&color=red&label=Toons+Healed)
+
+<img width="1246" height="240" alt="1000000421" src="https://github.com/user-attachments/assets/1757ea89-2905-4a1e-86f1-8ddc448d730c" />
 
 
   # 𝙷𝙸 𝚃𝙷𝙴𝚁𝙴 !!
@@ -8,7 +10,7 @@
   · · ─────── ·𖥸· ─────── · ·
 </p>
 
-![](https://komarev.com/ghpvc/?username=That1RASKL3&base=0&color=red&label=Toons+Healed)
+
 
 <p align="center">
   · · ─────── ·𖥸· ─────── · ·
