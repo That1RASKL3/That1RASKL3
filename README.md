@@ -1,6 +1,8 @@
 <img width="1246" height="240" alt="1000000421" src="https://github.com/user-attachments/assets/1757ea89-2905-4a1e-86f1-8ddc448d730c" />
 
-<img width="664" height="249" alt="1000000393" src="https://github.com/user-attachments/assets/8a8c7b2a-cc89-4b5c-ba6c-7642ce7025a3" />
+<p align="center">
+  <img width="664" height="249" alt="1000000393" src="https://github.com/user-attachments/assets/8a8c7b2a-cc89-4b5c-ba6c-7642ce7025a3" />
+</p>
 
 
   ## 𝙷𝙸 𝚃𝙷𝙴𝚁𝙴 !!
